@@ -1,6 +1,6 @@
 # Pernyataan orisinalitas
 
-Kami, anggota **Kelompok 6 (Kelas RA)** Desa **Banjar Agung**, menyatakan bahwa laporan, artikel, dokumentasi, dan produk **Portal Kesehatan Posyandu Banjar Agung** (*Pengembangan Website Edukasi dan Layanan Informasi Kesehatan Berbasis Web di Desa Banjar Agung*) merupakan hasil pekerjaan kelompok kami sesuai kontribusi yang tercantum di bawah ini. Kami mencantumkan sumber untuk setiap kutipan, data, kode, gambar, dan materi pihak lain yang digunakan serta mengungkapkan penggunaan AI dalam dokumen [K06_BanjarAgung_Pengungkapan_AI.md](K06_BanjarAgung_Pengungkapan_AI.md).
+Kami, anggota **Kelompok 6 (Kelas RA)** Desa **Banjar Agung**, menyatakan bahwa laporan, artikel, dokumentasi, dan produk **Portal Kesehatan Posyandu Banjar Agung** (*Pengembangan Website Edukasi dan Layanan Informasi Kesehatan Berbasis Web di Desa Banjar Agung*) merupakan hasil pekerjaan kelompok kami sesuai kontribusi yang tercantum di bawah ini. Kami mencantumkan sumber untuk setiap kutipan, data, kode, gambar, dan materi pihak lain yang digunakan serta mengungkapkan penggunaan AI dalam dokumen [K06_BanjarAgung_Pengungkapan_AI.pdf](K06_BanjarAgung_Pengungkapan_AI.pdf).
 
 | Nama anggota (NIM) | Kontribusi | Tanda tangan |
 | --- | --- | --- |
